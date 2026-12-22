@@ -13,6 +13,8 @@ For contract work, have a look at my [Résumé](/Resume-PawelCislo.pdf).
   Integrating Retrieval-Augmented Generation (RAG) systems with Large Language Models (LLMs) and vector databases for various industries.
 - **MLOps Platform** <span class="meta">[mlops] [kubernetes] [kubeflow] [aws] [python] • 2021 • ongoing</span><br/>
   Implementing and supporting the MLOps Kubeflow platform tailored for a pharmaceutical client.
+- [adiff](https://github.com/pyxelr/adiff) <span class="meta">[bash] [ai-agents] [tui] [homebrew] • 2026 • maintained</span><br/>
+  Agentic diff, installed with `brew install pyxelr/tap/adiff`. It opens the latest change an AI coding agent made from any folder in the tuicr review TUI, and sends line comments back to the agent. I use it daily with Claude Code.
 - [Hacker News Daily Digest](https://github.com/pyxelr/hackernews-daily-digest) <span class="meta">[python] [genai] [github-actions] • 2026 • maintained</span><br/>
   Self-hosted newsletter that emails the top Hacker News stories every morning with AI-generated summaries of the articles and their discussions. I read it daily to keep up with tech.
 - [Simple Banking System](https://github.com/pyxelr/simple-banking-system) <span class="meta">[python] [sqlite3] • 2020 • done</span><br/>

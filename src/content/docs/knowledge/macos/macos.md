@@ -68,6 +68,7 @@ tags:
 - [Presentify](https://presentifyapp.com/) ← screen annotator and cursor highlighter for presentations
 - [QSpace Pro](https://qspace.awehunt.com/en-us/index.html) ← more advanced Finder
 - [Raycast](https://www.raycast.com/) ← alternative to Alfred ([my setup](/knowledge/software/raycast/))
+- [Rex](https://superlogical.com/rex) ← modern terminal and multiplexer, which I use next to Ghostty (you can find my settings [here](https://github.com/pyxelr/my-terminal))
 - [Sloth](https://github.com/sveinbjornt/Sloth) ← show all open files, directories, sockets, pipes and devices in use by all running processes
 - [SoundSource](https://rogueamoeba.com/soundsource/) ← advanced audio controls and EQ
 - [System Color Picker](https://apps.apple.com/pl/app/system-color-picker/id1545870783?mt=12) ← built-in color picker
