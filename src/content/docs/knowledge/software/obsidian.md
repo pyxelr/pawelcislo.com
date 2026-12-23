@@ -29,11 +29,12 @@ tags:
 - [Execute Code](https://community.obsidian.md/plugins/execute-code) ← execute code in a note
 - [Filename Heading Sync](https://community.obsidian.md/plugins/obsidian-filename-heading-sync)
 - [Find orphaned files and broken links](https://community.obsidian.md/plugins/find-unlinked-files) ← find unlinked files (as attachments are not deleted when removing a page)
-- [Iconize](https://community.obsidian.md/plugins/obsidian-icon-folder)
+- ~~[Iconize](https://community.obsidian.md/plugins/obsidian-icon-folder)~~ ← deprecated ([info](https://github.com/FlorianWoelki/obsidian-iconize/discussions/646)), replaced with [Notemoji](https://community.obsidian.md/plugins/notemoji)
 - [Importer](https://community.obsidian.md/plugins/obsidian-importer) ← import notes from other apps
 - [Latex Suite](https://community.obsidian.md/plugins/obsidian-latex-suite)
 - [Lean Terminal](https://community.obsidian.md/plugins/lean-terminal) ← embedded terminal panel to run shell commands directly within the vault
 - [Linter](https://community.obsidian.md/plugins/obsidian-linter)
+- [Notemoji](https://community.obsidian.md/plugins/notemoji) ← emoji icons for notes and folders in the file explorer, tabs and links. Choose the "Twemoji" style in its settings. Better than [Iconic](https://community.obsidian.md/plugins/iconic), which only draws system emoji
 - [Quick Switcher++](https://community.obsidian.md/plugins/darlal-switcher-plus) ← disable `[CMD]` + `[O]` for Quick Switcher and set it for "Quick Switcher++ Standard Mode". Also, remove `Open quick switcher` from "Appearance" > "Ribbon menu configuration" settings. On [mobile](https://github.com/darlal/obsidian-switcher-plus/issues/222), change `New tab and mobile launcher options` to `Standard`
 - [Recent Files](https://community.obsidian.md/plugins/recent-files-obsidian)
 - [Smart Typography](https://community.obsidian.md/plugins/obsidian-smart-typography)
