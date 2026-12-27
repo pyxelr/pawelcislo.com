@@ -179,6 +179,7 @@ export default defineConfig({
                             { label: 'Alfred', slug: 'knowledge/software/alfred' },
                             { label: 'Anki', slug: 'knowledge/software/anki' },
                             { label: 'BetterTouchTool', slug: 'knowledge/software/bettertouchtool' },
+                            { label: 'Claude Code', slug: 'knowledge/software/claude-code' },
                             { label: 'Espanso', slug: 'knowledge/software/espanso' },
                             { label: 'Karabiner-Elements', slug: 'knowledge/software/karabiner-elements' },
                             { label: 'Obsidian', slug: 'knowledge/software/obsidian' },
