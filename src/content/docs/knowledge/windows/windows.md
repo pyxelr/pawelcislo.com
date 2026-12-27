@@ -71,7 +71,6 @@ tags:
 - [O&O ShutUp10++](https://www.oo-software.com/en/shutup10) ← free antispy tool for Windows 10 and 11
 - [Oh My Posh](https://ohmyposh.dev/) ← prompt theme engine for any shell
 - [Paragon Backup & Recovery](https://www.paragon-software.com/free/br-free/) ← system backup creator
-- [Patch My PC](https://patchmypc.com/home-updater) ← tool for detecting and automatically updating software (shows less stuff than UpdateHub)
 - [PDF-XChange Editor](https://www.tracker-software.com/product/pdf-xchange-editor) ← most feature-rich PDF viewer/editor
 - [PortableApps.com](https://portableapps.com/) ← full-featured portable software system
 - [Posh-Git](https://github.com/dahlbyk/posh-git) ← PowerShell environment for Git
@@ -90,9 +89,8 @@ tags:
 - [simplewall](https://github.com/henrypp/simplewall) ← configure Windows Filtering Platform (WFP) which can configure network activity on your computer
 - [Supermium](https://github.com/win32ss/supermium) ← Chromium fork for older Windows versions
 - [Sysinternals Utilities Index](https://docs.microsoft.com/en-us/sysinternals/downloads/) ← utilities to manage, diagnose, troubleshoot, and monitor a Microsoft Windows environment
-- [TaskbarX](https://github.com/ChrisAnd1998/TaskbarX) ← center Windows taskbar icons with a variety of animations and options
 - [Tribler](https://www.tribler.org/) ← privacy-focused torrent client using onion routing
-- [UpdateHub](https://github.com/NexovaDev/UpdateHub) ← tool for detecting and automatically updating software (shows more stuff than Patch My PC)
+- [UniGetUI](https://devolutions.net/unigetui/) ← GUI for package managers (WinGet, Scoop, Chocolatey) that also finds and installs software updates
 - [Windows Terminal](https://github.com/microsoft/terminal) ← modern terminal application
 - [WinMerge](https://winmerge.org/) ← open-source diff checker (required e.g. by Ditto)
 - [WinSCP](https://winscp.net/eng/index.php) ← popular SFTP client and FTP client for Microsoft Windows

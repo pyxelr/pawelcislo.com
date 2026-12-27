@@ -51,8 +51,8 @@ Ideally, don't sync hotkeys between Windows and macOS devices, because Obsidian'
 - file operations
   - `[CTRL/CMD]` + `[SHIFT]` + `[J]` ← open today's daily note
   - templates
-    - `[CTRL/CMD]` + `[SHIFT]` + `[H]` ← templater: insert templater/event_filename.md
-    - `[CTRL/CMD]` + `[SHIFT]` + `[M]` ← templater: insert templater/sprint_filename.md
+    - `[CTRL/CMD]` + `[SHIFT]` + `[H]` ← templater: insert usr/templater/event_filename.md
+    - `[CTRL/CMD]` + `[SHIFT]` + `[M]` ← templater: insert usr/templater/sprint_filename.md
     - `[CTRL/CMD]` + `[SHIFT]` + `[,]` ← templates: insert template
   - `[CTRL/CMD]` + `[SHIFT]` + `[DELETE]` ← delete current file (_however, maybe do not set it_)
 - text edit
@@ -68,15 +68,13 @@ Ideally, don't sync hotkeys between Windows and macOS devices, because Obsidian'
   - `[CTRL]` + `[SHIFT]` + `[ENTER]` ← table: add column after
   - `[CTRL]` + `[BACKSPACE]` ← table: delete row
   - `[CTRL]` + `[SHIFT]` + `[BACKSPACE]` ← table: delete column
-  - `[CTRL/CMD]` + `[SHIFT]` + `[;]` ← advanced tables: format all tables in this file
-  - `[ALT/CMD]` + `[SHIFT]` + `[ENTER]` ← advanced tables: insert row before current
 - navigation
   - `[CTRL/CMD]` + `[ALT/OPT]` + `[↑]` ← move line up
   - `[CTRL/CMD]` + `[ALT/OPT]` + `[↓]` ← move line down
   - `[CTRL/CMD]` + `[ALT/OPT]` + `[Z]` ← fold all headings and lists
   - `[CTRL/CMD]` + `[ALT]` + `[SHIFT]` + `[Z]` ← unfold all headings and lists
   - `[CTRL/CMD]` + `[ALT/OPT]` + `` [`] `` ← toggle fold on the current line
-  - `[CTRL/CMD]` + `[O]` ← Quick Switcher++: Open in Standard mode
+  - `[CTRL/CMD]` + `[O]` ← Quick Switcher++: Open in Standard mode (_you will need to disable hotkey for "Quick switcher: Open quick switcher"_)
 - view
   - `[CTRL/CMD]` + `[E]` ← toggle reading view (_default Obsidian hotkey_)
   - `[CTRL/CMD]` + `[SHIFT]` + `[E]` ← toggle live preview/source mode

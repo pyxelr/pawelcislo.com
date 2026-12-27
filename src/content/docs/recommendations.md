@@ -938,6 +938,7 @@ For more, visit my [Android notes](/knowledge/mobile/android/).
 - [Mathlab Graphing Calculator](https://www.mathlab.app/) ← scientific, graphing, fraction and matrix calculator in one app
 - [MMKV](https://github.com/Tencent/MMKV) ← efficient, small mobile key-value storage framework developed by WeChat. Works on iOS and Android
 - [Mobile Verification Toolkit](https://github.com/mvt-project/mvt) ← forensic tool to look for signs of infection in smartphone devices
+- [Morphe](https://morphe.software/) ← patches YouTube, YouTube Music and Reddit apps to block ads and add customisation
 - [Network Analyzer](https://techet.net/netanalyzer/) ← network analysis, scanning and problem detection
 - [One Calendar](https://www.onecalendar.nl/) ← manage all your calendars on all your devices
 - [Paprika](https://github.com/GeoffreyHecht/paprika) ← toolkit to detect some code smells in analysed Android applications
@@ -961,7 +962,6 @@ For more, visit my [Android notes](/knowledge/mobile/android/).
 - [WiGLE WiFi Wardriving](https://play.google.com/store/apps/details?id=net.wigle.wigleandroid) ← open source network observation, positioning, and display client from the world's largest queryable database of wireless networks
 - [Winlator](https://winlator.org/index.php) ← Android application that lets you to run Windows (x86_64) applications with [Wine](https://www.winehq.org/) and [Box86/Box64](https://github.com/ptitSeb)
 - [Yanosik](https://play.google.com/store/apps/details?id=pl.neptis.yanosik.mobi.android&hl=pl) ← navigation for Polish roads that provides real-time alerts about police patrols, speed checks, accidents. You can use it in Android Auto in the background, while using Google Maps
-- [YouTube ReVanced](https://github.com/ReVanced/revanced-manager) ← official replacement for YouTube Vanced
 
 ## 🎶 Music
 
@@ -1366,7 +1366,6 @@ For more, visit my [Windows notes](/knowledge/windows/windows/).
 - [NirSoft - freeware utilities](https://www.nirsoft.net/utils/index.html) ← freeware tools and system utilities
 - [Oh My Posh](https://ohmyposh.dev/) ← prompt theme engine for any shell. Alternatively, use [Starship](https://github.com/starship/starship)
 - [Paragon Backup & Recovery](https://www.paragon-software.com/free/br-free/) ← system backup creator
-- [Patch My PC](https://patchmypc.com/home-updater) ← tool for detecting and automatically updating software (shows less stuff than UpdateHub)
 - [PDF-XChange Editor](https://www.tracker-software.com/product/pdf-xchange-editor) ← most feature-rich PDF viewer/editor
 - [PortableApps.com](https://portableapps.com/) ← full-featured portable software system
 - [Posh-Git](https://github.com/dahlbyk/posh-git) ← PowerShell environment for Git
@@ -1384,9 +1383,8 @@ For more, visit my [Windows notes](/knowledge/windows/windows/).
 - [simplewall](https://github.com/henrypp/simplewall) ← configure Windows Filtering Platform (WFP) which can configure network activity on your computer
 - [Supermium](https://github.com/win32ss/supermium) ← Chromium fork for older Windows versions
 - [Sysinternals Utilities Index](https://docs.microsoft.com/en-us/sysinternals/downloads/) ← utilities to manage, diagnose, troubleshoot, and monitor a Microsoft Windows environment
-- [TaskbarX](https://github.com/ChrisAnd1998/TaskbarX) ← center Windows taskbar icons with a variety of animations and options
 - [Tribler](https://www.tribler.org/) ← privacy-focused torrent client using onion routing
-- [UpdateHub](https://github.com/NexovaDev/UpdateHub) ← tool for detecting and automatically updating software (shows more stuff than Patch My PC)
+- [UniGetUI](https://devolutions.net/unigetui/) ← GUI for package managers (WinGet, Scoop, Chocolatey) that also finds and installs software updates
 - [Windows Terminal](https://github.com/microsoft/terminal) ← modern terminal application (you can find my settings [here](https://github.com/pyxelr/my-terminal))
 - [WinMerge](https://winmerge.org/) ← open-source diff checker (required e.g. by Ditto)
 - [WinSCP](https://winscp.net/eng/index.php) ← popular SFTP client and FTP client for Microsoft Windows
