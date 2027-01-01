@@ -4,10 +4,6 @@ import Pagination from 'virtual:starlight/components/Pagination';
 import config from 'virtual:starlight/user-config';
 import { Icon } from '@astrojs/starlight/components';
 
-const currentYear = new Date().getFullYear();
-const startYear = 2018;
-const yearRange = currentYear > startYear ? `${startYear} – ${currentYear}` : startYear;
-
 const { lang, lastUpdated, entry } = Astro.locals.starlightRoute;
 const slug = entry?.id ?? '';
 const filePath = entry?.filePath;
@@ -96,7 +92,7 @@ const articleSchema = isPost ? {
 			</a>
 		)}
 		<p class="copyright">
-			© {yearRange} Paweł Cisło
+			© 2018 Paweł Cisło
 		</p>
 		<p class="links">
 			<a href="https://pawelcislo.substack.com" target="_blank" rel="noopener noreferrer">Newsletter</a> | <a href="/rss.xml">RSS Feed</a> | <a href="https://ko-fi.com/pawelcislo" target="_blank" rel="noopener noreferrer">Support</a>

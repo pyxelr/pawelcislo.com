@@ -12,7 +12,6 @@ Inside of your Astro + Starlight project, you'll see the following folders and f
 
 ```text
 .
-├── .github/workflows/          # GitHub Actions (yearly rebuild)
 ├── plugins/                    # Custom remark/rehype plugins
 ├── public/                     # Static assets served as-is (favicon, linked images, etc.)
 ├── scripts/                    # Utility scripts (sync recommendations, link checker, etc.)
@@ -110,8 +109,6 @@ This runs, in order:
 3. `npm run build` — the same pipeline Cloudflare runs (including the recommendations sync)
 
 If all three pass, the push should deploy cleanly.
-
-Additionally, a **GitHub Actions** scheduled workflow triggers a Cloudflare rebuild on January 1st each year to update the copyright year in the footer.
 
 ## 📚 Resources
 

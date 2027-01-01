@@ -185,7 +185,6 @@ After the core migration, I spent time on improvements that would have been pain
 - **[Recommendations](/recommendations/) sync** script (`npm run sync:recommendations`) — pulls the [recommendations-for-engineers](https://github.com/pyxelr/recommendations-for-engineers) README from GitHub and transforms it into a Starlight-compatible page (converting admonitions, stripping TOC, fixing links)
 - **Newsletter migration** from Mailchimp to [Substack](https://pawelcislo.substack.com/)
 - **Donation link** migration from PayPal to [Ko-Fi](https://ko-fi.com/pawelcislo)
-- **Yearly auto-rebuild** via a Cloudflare deploy hook triggered by GitHub Actions (to keep the copyright year current)
 - **Downtime monitoring** with [UptimeRobot](https://uptimerobot.com/) — free checks every 5 minutes with email alerts
 - **Knowledge base** section — a growing digital garden with 16+ pages on topics from Kubernetes to music production
 

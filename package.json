@@ -24,7 +24,7 @@
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/starlight": "^0.43.4",
-    "astro": "^7.5.3",
+    "astro": "^7.5.8",
     "rehype-katex": "^7.0.1",
     "remark-math": "^6.0.0",
     "sharp": "^0.35.6",
